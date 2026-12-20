@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="2" role="img" aria-label="Sun">
+  <title>Sun</title>
+  <desc>ライトテーマを表す太陽。</desc>
+  <path d="M 22 18 A 6.32456 6.32456 0 0 1 14 22 A 6.32456 6.32456 0 0 1 10 14 A 6.32456 6.32456 0 0 1 18 10 A 6.32456 6.32456 0 0 1 22 18 Z"/>
+  <path d="M 16 3 L 16 6"/>
+  <path d="M 16 26 L 16 29"/>
+  <path d="M 3 16 L 6 16"/>
+  <path d="M 26 16 L 29 16"/>
+  <path d="M 7 7 L 9 9"/>
+  <path d="M 23 9 L 25 7"/>
+  <path d="M 7 25 L 9 23"/>
+  <path d="M 23 23 L 25 25"/>
+</svg>

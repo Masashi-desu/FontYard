@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="2" role="img" aria-label="Close">
+  <title>Close</title>
+  <desc>ダイアログを閉じる、または描画を中止する×印。</desc>
+  <path d="M 8 8 L 24 24"/>
+  <path d="M 24 8 L 8 24"/>
+</svg>

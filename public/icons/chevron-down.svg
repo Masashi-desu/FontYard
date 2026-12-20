@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="2" role="img" aria-label="Chevron Down">
+  <title>Chevron Down</title>
+  <desc>展開メニューを開く下向きの山形。</desc>
+  <path d="M 7.88388 11.11612 L 12.38388 15.61612 L 10.61612 17.38388 L 6.11612 12.88388 Z M 5.75 12 A 1.25 1.25 0 0 1 8.25 12 A 1.25 1.25 0 0 1 5.75 12 Z M 12.38388 15.61612 L 15.85858 19.09081 A 0.2 0.2 0 0 0 16.14142 19.09081 L 19.61612 15.61612 L 21.38388 17.38388 L 17.0253 21.74246 A 1.45 1.45 0 0 1 14.9747 21.74246 L 10.61612 17.38388 Z M 19.61612 15.61612 L 24.11612 11.11612 L 25.88388 12.88388 L 21.38388 17.38388 Z M 23.75 12 A 1.25 1.25 0 0 1 26.25 12 A 1.25 1.25 0 0 1 23.75 12 Z" fill="currentColor" stroke="none"/>
+</svg>
